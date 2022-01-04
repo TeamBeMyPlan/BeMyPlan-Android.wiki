@@ -237,8 +237,8 @@ WriteFragment
 <br>
 **자주 사용하는 동사는 용법에 맞게 사용한다.**
 
-|   Word     | Description                             |
-| ————— | —————————————————      |
+|   Word     | Description  |
+| ------------ | --------      |
 | show       | Invisible한 것을 Visible하게 바꾸는 동작          |
 | check      | 어떤 것을 확인한 후 boolean 또는 값으로 반환하는 동작   |
 | is         | 어떤 것인지 확인한 후 boolean으로 반환하는 동작        |
