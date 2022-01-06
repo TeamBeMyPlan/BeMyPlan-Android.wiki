@@ -68,7 +68,7 @@ Branch의 Naming Rule은 1.2.1을 따른다. Branch는 가능한 한 작업단�
 
 #### 1.2.1. Branch Naming Rule
 
-Branch를 생성하기 전 Issue를 먼저 작성한다. Issue 작성 후 생성되는 번호와 Issue의 간략한 설명 등을 조합하여 Branch의 이름을 결정한다. `<Prefix>/<Issue_Number>-<Description>` 의 양식을 따른다.
+Branch를 생성하기 전 Issue를 먼저 작성한다. Issue 작성 후 생성되는 번호와 Issue의 간략한 설명 등을 조합하여 Branch의 이름을 결정한다. `<Prefix>/<Issue_Number>` 의 양식을 따른다.
 
 #### 1.2.2. Prefix
 
