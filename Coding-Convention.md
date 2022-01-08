@@ -72,6 +72,7 @@ View 이름의 Pascal Case를 축약하여 Snake Case로 변환한 것을 Prefix
 | Toolbar              | `tb_`  |
 | RecyclerView         | `rv_`  |
 | Layout               |`layout_`|
+| FragmentContainerView | `fcv_` |
 | BottomNavigationView | `bnv_` |
 | ..                   | ..     |
 
