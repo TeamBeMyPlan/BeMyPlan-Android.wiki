@@ -1,4 +1,4 @@
 Welcome to the BeMyPlan-Android wiki!
 
-- ### [Coding-Convention](/Coding-Convention)
+- ### [Coding-Convention](../wiki/Coding-Convention)
 - ### [Git-Flow](/Git-flow)
