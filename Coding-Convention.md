@@ -67,7 +67,7 @@ View 이름의 Pascal Case를 축약하여 Snake Case로 변환한 것을 Prefix
 | -------------------- | ------ |
 | TextView             | `tv_`  |
 | ImageView            | `iv_`  |
-| EditText             | `et`   |
+| EditText             | `et_`   |
 | Button, ImageButton  | `btn_` |
 | Toolbar              | `tb_`  |
 | RecyclerView         | `rv_`  |
